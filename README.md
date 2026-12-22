@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Viraat Chandel, Computer Science student focused on AI and ML" width="100%">
+  <img src="./assets/banner-v2.png" alt="Viraat Chandel, Computer Science student, with a glowing 3D geometric model" width="100%">
 </div>
 
 ## About me
